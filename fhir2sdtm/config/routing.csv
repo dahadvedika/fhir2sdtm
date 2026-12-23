@@ -1,0 +1,30 @@
+loinc,description,domain,testcd,test,origin
+8302-2,Body Height,VS,HEIGHT,Height,paper
+29463-7,Body Weight,VS,WEIGHT,Weight,paper
+39156-5,Body Mass Index,VS,BMI,Body Mass Index,paper
+2339-0,Glucose in Blood,LB,GLUC,Glucose,paper
+4548-4,Hemoglobin A1c in Blood,LB,HBA1C,Hemoglobin A1C,paper
+14959-1,Microalbumin/Creatinine in Urine,LB,ALBCREAT,Albumin/Creatinine,paper
+33914-3,GFR Estimated (MDRD),LB,GFRE,"GFR, Estimated",paper
+8480-6,Systolic Blood Pressure,VS,SYSBP,Systolic Blood Pressure,added
+8462-4,Diastolic Blood Pressure,VS,DIABP,Diastolic Blood Pressure,added
+8867-4,Heart Rate,VS,PULSE,Pulse Rate,added
+9279-1,Respiratory Rate,VS,RESP,Respiratory Rate,added
+8310-5,Body Temperature,VS,TEMP,Temperature,added
+2708-6,Oxygen Saturation,VS,OXYSAT,Oxygen Saturation,added
+718-7,Hemoglobin in Blood,LB,HGB,Hemoglobin,added
+6690-2,Leukocytes in Blood,LB,WBC,Leukocytes,added
+789-8,Erythrocytes in Blood,LB,RBC,Erythrocytes,added
+777-3,Platelets in Blood,LB,PLAT,Platelets,added
+4544-3,Hematocrit of Blood,LB,HCT,Hematocrit,added
+2093-3,Cholesterol in Serum or Plasma,LB,CHOL,Cholesterol,added
+2571-8,Triglyceride in Serum or Plasma,LB,TRIG,Triglycerides,added
+18262-6,LDL Cholesterol,LB,LDL,LDL Cholesterol,added
+2085-9,HDL Cholesterol,LB,HDL,HDL Cholesterol,added
+6299-2,Urea Nitrogen in Blood,LB,UREAN,Blood Urea Nitrogen,added
+38483-4,Creatinine in Blood,LB,CREAT,Creatinine,added
+49765-1,Calcium in Blood,LB,CA,Calcium,added
+2947-0,Sodium in Blood,LB,SODIUM,Sodium,added
+6298-4,Potassium in Blood,LB,K,Potassium,added
+2069-3,Chloride in Blood,LB,CL,Chloride,added
+20565-8,Carbon Dioxide Total in Blood,LB,CO2,Carbon Dioxide,added

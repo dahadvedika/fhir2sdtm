@@ -1,0 +1,403 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:123",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "123",
+        "gender": "male",
+        "birthDate": "1980-06-15",
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "display": "White"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "White"
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity",
+            "extension": [
+              {
+                "url": "ombCategory",
+                "valueCoding": {
+                  "display": "Not Hispanic or Latino"
+                }
+              },
+              {
+                "url": "text",
+                "valueString": "Not Hispanic or Latino"
+              }
+            ]
+          }
+        ],
+        "address": [
+          {
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:456",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "456",
+        "gender": "female",
+        "birthDate": "1975-01-01",
+        "deceasedDateTime": "2024-12-01T00:00:00Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "c1",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "38341003",
+              "display": "Hypertensive disorder"
+            }
+          ],
+          "text": "Hypertension (disorder)"
+        },
+        "onsetDateTime": "2021-05-02T08:00:00Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "c2",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "44054006",
+              "display": "Diabetes mellitus type 2"
+            }
+          ],
+          "text": "Type 2 diabetes mellitus (disorder)"
+        },
+        "onsetDateTime": "2022-01-10T09:00:00Z",
+        "abatementDateTime": "2023-02-01"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c3",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "c3",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "473461003",
+              "display": "Educated to high school level (finding)"
+            }
+          ],
+          "text": "Educated to high school level (finding)"
+        },
+        "onsetDateTime": "2020-01-01T00:00:00Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:m1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "m1",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "861007",
+              "display": "metformin hydrochloride 500 MG Oral Tablet"
+            }
+          ],
+          "text": "metformin hydrochloride 500 MG Oral Tablet"
+        },
+        "authoredOn": "2022-01-12T10:00:00Z",
+        "dosageInstruction": [
+          {
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 500,
+                  "unit": "mg"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:med2",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med2",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197361",
+              "display": "amlodipine 5 MG Oral Tablet"
+            }
+          ],
+          "text": "amlodipine 5 MG Oral Tablet"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:m2",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "m2",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "medicationReference": {
+          "reference": "Medication/med2"
+        },
+        "authoredOn": "2021-06-01T10:00:00Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:o1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "o1",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body Weight"
+            }
+          ],
+          "text": "Body Weight"
+        },
+        "effectiveDateTime": "2024-03-15T10:30:00Z",
+        "valueQuantity": {
+          "value": 82,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:o2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "o2",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Glucose [Mass/volume] in Blood"
+        },
+        "effectiveDateTime": "2024-03-15T10:35:00Z",
+        "valueQuantity": {
+          "value": 105.4,
+          "unit": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:o3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "o3",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel"
+            }
+          ],
+          "text": "Blood pressure panel"
+        },
+        "effectiveDateTime": "2024-03-15T10:30:00Z",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic Blood Pressure"
+                }
+              ],
+              "text": "Systolic Blood Pressure"
+            },
+            "valueQuantity": {
+              "value": 128,
+              "unit": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic Blood Pressure"
+                }
+              ],
+              "text": "Diastolic Blood Pressure"
+            },
+            "valueQuantity": {
+              "value": 84,
+              "unit": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:o4",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "o4",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hospital.example/local-codes",
+              "code": "LOCAL-77",
+              "display": "Clinic wellness score"
+            }
+          ]
+        },
+        "effectiveDateTime": "2024-03-15T10:30:00Z",
+        "valueInteger": 7
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:o5",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "o5",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/123"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "72166-2",
+              "display": "Tobacco smoking status"
+            }
+          ],
+          "text": "Tobacco smoking status"
+        },
+        "effectiveDateTime": "2024-03-15T10:30:00Z",
+        "valueCodeableConcept": {
+          "text": "Never smoker"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:o6",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "o6",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/456"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "effectiveDateTime": "2024-06-01T09:00:00Z",
+        "valueQuantity": {
+          "value": 72,
+          "unit": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:o7",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "o7",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/999"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body Weight"
+            }
+          ],
+          "text": "Body Weight"
+        },
+        "effectiveDateTime": "2024-06-01T09:00:00Z",
+        "valueQuantity": {
+          "value": 70,
+          "unit": "kg"
+        }
+      }
+    }
+  ]
+}
