@@ -80,7 +80,7 @@ and why.
 You need Python 3.9 or later. There are no other dependencies.
 
 ```
-git clone https://github.com/<your-username>/fhir2sdtm.git
+git clone https://github.com/dahadvedika/fhir2sdtm.git
 cd fhir2sdtm
 pip install -e .
 ```
