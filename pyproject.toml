@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhir2sdtm"
+version = "0.1.0"
+description = "Convert FHIR R4 patient data into SDTM datasets (DM, VS, LB, CM, MH)."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Vedika Dahad"}]
+keywords = ["fhir", "sdtm", "cdisc", "real-world-data", "health-informatics"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+fhir2sdtm = "fhir2sdtm.cli:main"
+
+[tool.setuptools]
+packages = ["fhir2sdtm", "fhir2sdtm.mappers"]
+
+[tool.setuptools.package-data]
+fhir2sdtm = ["config/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
